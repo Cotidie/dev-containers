@@ -36,6 +36,7 @@ docker compose exec <service> zsh
 - X11 forwarding set up for GUI tools (RViz, rqt, etc.):
   ```bash
   xhost +local:docker
+  docker compose run --rm ros2-jazzy
   ```
 
 ### Start the container
