@@ -1,0 +1,22 @@
+services:
+  ros2-jazzy:
+    build: .
+    image: ros2-jazzy:latest
+    container_name: ros2
+    stdin_open: true
+    tty: true
+    network_mode: host
+    command: zsh
+    environment:
+      DISPLAY: ${DISPLAY}
+      QT_X11_NO_MITSHM: 1
+      QT_QPA_PLATFORM: xcb
+      XAUTHORITY: /tmp/.docker.xauth
+    volumes:
+      - /tmp/.X11-unix:/tmp/.X11-unix:rw
+      - /tmp/.docker.xauth:/tmp/.docker.xauth:rw
+      - /home/cotidie/repositories:/home/ubuntu/repositories
+    devices:
+      - /dev/dri:/dev/dri
+    group_add:
+      - video
