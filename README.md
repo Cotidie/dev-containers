@@ -22,6 +22,8 @@ docker compose exec <service> zsh
 
 ## ros2
 
+This container provides a ready-to-use **ROS 2 Jazzy** desktop workspace: the full desktop installation (including RViz, rqt, and nav/perception tools) wrapped with X11 passthrough so GUI tools render on the host display.
+
 ### Prerequisites
 
 - Docker and Docker Compose installed on the host.
